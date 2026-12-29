@@ -59,55 +59,55 @@ history (rungs H1 to H7),ANN (multilayer perceptron),final ensemble,3 seeds
 history (rungs H1 to H7),k-nearest neighbors,metric,manhattan
 history (rungs H1 to H7),k-nearest neighbors,n_neighbors,44
 history (rungs H1 to H7),k-nearest neighbors,weights,distance
-"public data, Medellín",LightGBM,colsample_bytree,0.6172
-"public data, Medellín",LightGBM,learning_rate,0.01128
-"public data, Medellín",LightGBM,min_child_samples,5
-"public data, Medellín",LightGBM,n_estimators,1245
-"public data, Medellín",LightGBM,num_leaves,42
-"public data, Medellín",LightGBM,reg_lambda,24.67
-"public data, Medellín",LightGBM,subsample,0.7633
-"public data, Medellín","LightGBM, static inputs",colsample_bytree,0.8691
-"public data, Medellín","LightGBM, static inputs",learning_rate,0.02807
-"public data, Medellín","LightGBM, static inputs",min_child_samples,55
-"public data, Medellín","LightGBM, static inputs",n_estimators,649
-"public data, Medellín","LightGBM, static inputs",num_leaves,27
-"public data, Medellín","LightGBM, static inputs",reg_lambda,0.2024
-"public data, Medellín","LightGBM, static inputs",subsample,0.9735
-"public data, Medellín","LightGBM, static inputs + SNR of the same packet",colsample_bytree,0.569
-"public data, Medellín","LightGBM, static inputs + SNR of the same packet",learning_rate,0.01
-"public data, Medellín","LightGBM, static inputs + SNR of the same packet",min_child_samples,5
-"public data, Medellín","LightGBM, static inputs + SNR of the same packet",n_estimators,1500
-"public data, Medellín","LightGBM, static inputs + SNR of the same packet",num_leaves,27
-"public data, Medellín","LightGBM, static inputs + SNR of the same packet",reg_lambda,30
-"public data, Medellín","LightGBM, static inputs + SNR of the same packet",subsample,0.6
-"public data, campus",LightGBM,colsample_bytree,0.944
-"public data, campus",LightGBM,learning_rate,0.01046
-"public data, campus",LightGBM,min_child_samples,5
-"public data, campus",LightGBM,n_estimators,719
-"public data, campus",LightGBM,num_leaves,255
-"public data, campus",LightGBM,reg_lambda,0.3134
-"public data, campus",LightGBM,subsample,0.8366
-"public data, campus","LightGBM, static inputs without the weather",colsample_bytree,0.5055
-"public data, campus","LightGBM, static inputs without the weather",learning_rate,0.02148
-"public data, campus","LightGBM, static inputs without the weather",min_child_samples,12
-"public data, campus","LightGBM, static inputs without the weather",n_estimators,545
-"public data, campus","LightGBM, static inputs without the weather",num_leaves,229
-"public data, campus","LightGBM, static inputs without the weather",reg_lambda,28.41
-"public data, campus","LightGBM, static inputs without the weather",subsample,0.9293
-"public data, campus","LightGBM, static inputs",colsample_bytree,0.7574
-"public data, campus","LightGBM, static inputs",learning_rate,0.01
-"public data, campus","LightGBM, static inputs",min_child_samples,259
-"public data, campus","LightGBM, static inputs",n_estimators,418
-"public data, campus","LightGBM, static inputs",num_leaves,255
-"public data, campus","LightGBM, static inputs",reg_lambda,15.85
-"public data, campus","LightGBM, static inputs",subsample,0.7217
-"public data, campus","LightGBM, static inputs + SNR of the same packet",colsample_bytree,0.5
-"public data, campus","LightGBM, static inputs + SNR of the same packet",learning_rate,0.01
-"public data, campus","LightGBM, static inputs + SNR of the same packet",min_child_samples,5
-"public data, campus","LightGBM, static inputs + SNR of the same packet",n_estimators,529
-"public data, campus","LightGBM, static inputs + SNR of the same packet",num_leaves,255
-"public data, campus","LightGBM, static inputs + SNR of the same packet",reg_lambda,0.1
-"public data, campus","LightGBM, static inputs + SNR of the same packet",subsample,0.6
+"public dataset, Medellín",LightGBM,colsample_bytree,0.6172
+"public dataset, Medellín",LightGBM,learning_rate,0.01128
+"public dataset, Medellín",LightGBM,min_child_samples,5
+"public dataset, Medellín",LightGBM,n_estimators,1245
+"public dataset, Medellín",LightGBM,num_leaves,42
+"public dataset, Medellín",LightGBM,reg_lambda,24.67
+"public dataset, Medellín",LightGBM,subsample,0.7633
+"public dataset, Medellín","LightGBM, static inputs",colsample_bytree,0.8691
+"public dataset, Medellín","LightGBM, static inputs",learning_rate,0.02807
+"public dataset, Medellín","LightGBM, static inputs",min_child_samples,55
+"public dataset, Medellín","LightGBM, static inputs",n_estimators,649
+"public dataset, Medellín","LightGBM, static inputs",num_leaves,27
+"public dataset, Medellín","LightGBM, static inputs",reg_lambda,0.2024
+"public dataset, Medellín","LightGBM, static inputs",subsample,0.9735
+"public dataset, Medellín","LightGBM, static inputs + SNR of the same packet",colsample_bytree,0.569
+"public dataset, Medellín","LightGBM, static inputs + SNR of the same packet",learning_rate,0.01
+"public dataset, Medellín","LightGBM, static inputs + SNR of the same packet",min_child_samples,5
+"public dataset, Medellín","LightGBM, static inputs + SNR of the same packet",n_estimators,1500
+"public dataset, Medellín","LightGBM, static inputs + SNR of the same packet",num_leaves,27
+"public dataset, Medellín","LightGBM, static inputs + SNR of the same packet",reg_lambda,30
+"public dataset, Medellín","LightGBM, static inputs + SNR of the same packet",subsample,0.6
+"public dataset, campus",LightGBM,colsample_bytree,0.944
+"public dataset, campus",LightGBM,learning_rate,0.01046
+"public dataset, campus",LightGBM,min_child_samples,5
+"public dataset, campus",LightGBM,n_estimators,719
+"public dataset, campus",LightGBM,num_leaves,255
+"public dataset, campus",LightGBM,reg_lambda,0.3134
+"public dataset, campus",LightGBM,subsample,0.8366
+"public dataset, campus","LightGBM, static inputs without the weather",colsample_bytree,0.5055
+"public dataset, campus","LightGBM, static inputs without the weather",learning_rate,0.02148
+"public dataset, campus","LightGBM, static inputs without the weather",min_child_samples,12
+"public dataset, campus","LightGBM, static inputs without the weather",n_estimators,545
+"public dataset, campus","LightGBM, static inputs without the weather",num_leaves,229
+"public dataset, campus","LightGBM, static inputs without the weather",reg_lambda,28.41
+"public dataset, campus","LightGBM, static inputs without the weather",subsample,0.9293
+"public dataset, campus","LightGBM, static inputs",colsample_bytree,0.7574
+"public dataset, campus","LightGBM, static inputs",learning_rate,0.01
+"public dataset, campus","LightGBM, static inputs",min_child_samples,259
+"public dataset, campus","LightGBM, static inputs",n_estimators,418
+"public dataset, campus","LightGBM, static inputs",num_leaves,255
+"public dataset, campus","LightGBM, static inputs",reg_lambda,15.85
+"public dataset, campus","LightGBM, static inputs",subsample,0.7217
+"public dataset, campus","LightGBM, static inputs + SNR of the same packet",colsample_bytree,0.5
+"public dataset, campus","LightGBM, static inputs + SNR of the same packet",learning_rate,0.01
+"public dataset, campus","LightGBM, static inputs + SNR of the same packet",min_child_samples,5
+"public dataset, campus","LightGBM, static inputs + SNR of the same packet",n_estimators,529
+"public dataset, campus","LightGBM, static inputs + SNR of the same packet",num_leaves,255
+"public dataset, campus","LightGBM, static inputs + SNR of the same packet",reg_lambda,0.1
+"public dataset, campus","LightGBM, static inputs + SNR of the same packet",subsample,0.6
 static input subsets (notebook 18),"LightGBM, distance only",colsample_bytree,0.6379
 static input subsets (notebook 18),"LightGBM, distance only",learning_rate,0.01
 static input subsets (notebook 18),"LightGBM, distance only",max_depth,9
