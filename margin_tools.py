@@ -1,6 +1,6 @@
-"""Calibration and validation tools for fade margins (notebooks 16 to 19).
+"""Calibration and validation tools for fade margins, shared by the notebooks.
 
-A margin is an upper quantile forecast of the path-loss deviation y from the link's anchor. A base predictor b gives a threshold
+A margin is an upper quantile forecast of the path loss deviation y from the link's anchor. A base predictor b gives a threshold
 for every packet, a calibration adds a shift c from earlier scores s = y - b, and a packet is covered when y <= b + c.
 Everything here is causal: a shift only sees scores of earlier packets.
 """
@@ -15,7 +15,7 @@ def pinball(y, m, tau):
 
 
 def conformal_level(n, tau):
-    """Split-conformal level with the finite-sample correction: ceil((n + 1) tau) / n, capped at 1."""
+    """Split conformal level with the finite-sample correction: ceil((n + 1) tau) / n, capped at 1."""
     return min(1.0, np.ceil((n + 1) * tau) / n)
 
 
@@ -68,7 +68,7 @@ def day_codes(t):
 
 def boot_stat(day, cols, f, B=2000, seed=0):
     """Day-block bootstrap. cols is an n x k array of per-packet quantities, f maps a (B, k) array of resampled totals to B statistics.
-    Returns the statistic on the data and its 95 % interval."""
+    Returns the statistic over all days and its 95 % interval."""
     cols = np.asarray(cols, float).reshape(len(day), -1)
     D = day.max() + 1
     S = np.column_stack([np.bincount(day, weights=cols[:, j], minlength=D) for j in range(cols.shape[1])])
@@ -94,7 +94,7 @@ def clustering_ratio(T):
 
 
 def christoffersen_independence(n):
-    """Likelihood-ratio statistic of Christoffersen (1998) for first-order dependence of the hits, from the counts n00, n01, n10, n11."""
+    """Likelihood ratio statistic of Christoffersen (1998) for first-order dependence of the hits, from the counts n00, n01, n10, n11."""
     n00, n01, n10, n11 = n
     pi, p01, p11 = (n01 + n11) / sum(n), n01 / (n00 + n01), n11 / (n10 + n11)
     l0 = (n00 + n10) * np.log(1 - pi) + (n01 + n11) * np.log(pi)
