@@ -5,8 +5,8 @@
 set -e
 cd "$(dirname "$0")"
 for n in 00 01 02 03 04 05 06 07 08 10 11 12 13 14 09 15 16 17 18 19 20 21 22 23 24; do
-    nb=$(ls "${n}"_*.ipynb)
-    case "$nb" in 06_*|14_*) kernel=lorawan-pathloss-rapids ;; *) kernel=lorawan-pathloss ;; esac
+    nb=$(ls notebooks/"${n}"_*.ipynb)
+    case "$nb" in */06_*|*/14_*) kernel=lorawan-pathloss-rapids ;; *) kernel=lorawan-pathloss ;; esac
     echo "$(date '+%F %T')  $nb  ($kernel)"
     python - "$nb" "$kernel" <<'PY'
 import sys, nbformat
